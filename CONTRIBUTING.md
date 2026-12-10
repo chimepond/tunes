@@ -282,7 +282,7 @@ check must run.
 `.github/workflows/tune-pr.yml` prepares the `Validate tune contribution` job for
 `pull_request` to `main` on Ubuntu 24.04 with its system Python, GCC and Make. It checks
 the trusted base commit, fetches candidate Git objects without checking them out,
-and builds only a separately pinned public `chimepond/jottune-synth` commit.
+and builds only a separately pinned public `nmicic/jottune-synth` commit.
 The checkout action uses a full verified revision, persisted credentials are
 disabled, and the job has read-only contents permission and no service secrets.
 Its reviewed run steps execute the base checker and pinned SDK only; they do

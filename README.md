@@ -16,7 +16,7 @@ The retained archive now carries bounded `# jottune-tl 1 1` metadata headers,
 with exact known titles, collections and per-version declarations. Headerless
 songs remain valid. The first counter identifies the TL format and
 the second the required engine compatibility; unsupported versions are refused.
-The authoritative [format contract](https://github.com/chimepond/jottune-synth/blob/main/docs/TL-FORMAT.md) defines
+The authoritative [format contract](https://github.com/nmicic/jottune-synth/blob/main/docs/TL-FORMAT.md) defines
 fields and limits. Metadata is descriptive data and never executable instructions.
 
 `library.json` maps titles and versions to their canonical music-body SHA-256 filenames.
@@ -26,7 +26,7 @@ have distinct saved arrangements; title alone is not an identity.
 
 ## Related repositories
 
-The native replay and export commands below use a built [JotTune Synth](https://github.com/chimepond/jottune-synth)
+The native replay and export commands below use a built [JotTune Synth](https://github.com/nmicic/jottune-synth)
 checkout beside this one, at `../jottune-synth`. Clone it there and run `make` in it to
 build `build/s12e10p1v1/harness`; its README has the project map.
 You can also listen to the collection in the browser. [ChimePond](https://chimepond.com)
@@ -57,7 +57,7 @@ open a terminal in `jottune-synth` and skip the clone step.
 
 ```sh
 git clone https://github.com/chimepond/tunes.git
-git clone https://github.com/chimepond/jottune-synth.git
+git clone https://github.com/nmicic/jottune-synth.git
 cd jottune-synth
 ```
 
@@ -89,7 +89,7 @@ MP3 uses LAME or FFmpeg with libmp3lame. WAV preserves the native sample rate
 and channels. For the 583 versions in v0.1.0, allow roughly 641 MiB for MP3
 or 6.2 GiB for WAV. Rerun the same command to resume. To add a piano-roll PNG
 beside each track, follow the optional browser setup and add `--piano-roll`.
-[Batch export guide](https://github.com/chimepond/jottune-synth/blob/main/tools/README.md#batch-export)
+[Batch export guide](https://github.com/nmicic/jottune-synth/blob/main/tools/README.md#batch-export)
 
 ### Verify one saved score
 
